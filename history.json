@@ -1,0 +1,542 @@
+[
+    {
+        "mananger_response": {
+            "question": "When did it start?",
+            "end_conversation": false,
+            "reasoning": "The conversation history is empty, indicating the start of the interview. From the provided question list, 'When did it start?' (qid: 00002) is the most appropriate and common initial question to begin characterizing a chief complaint.",
+            "qid": "00002"
+        }
+    },
+    {
+        "nurse_response": {
+            "question": "I'm sorry to hear you're not feeling well. Can you tell me when this started?"
+        }
+    },
+    {
+        "patient_response": {
+            "answer": "It's been gradual, I guess. The tiredness... that's been bad for a few months now. But the swelling in my belly and my legs, that's gotten really noticeable in the last month or so. And, um, my skin's been so itchy lately."
+        }
+    },
+    {
+        "dynamic_q_response": {
+            "questions": [
+                "Can you describe the swelling in your belly and legs?",
+                "Have you noticed any changes in your urination, like decreased output or color?",
+                "Have you experienced any shortness of breath or changes in your appetite?"
+            ]
+        }
+    },
+    {
+        "mananger_response": {
+            "question": "Can you describe the swelling in your belly and legs?",
+            "end_conversation": false,
+            "reasoning": "The patient just mentioned specific new symptoms: 'swelling in my belly and my legs' and 'my skin's been so itchy lately.' Following the 'Immediate Symptom Follow-up' protocol, I selected the drill-down question 'Can you describe the swelling in your belly and legs?' (G7XXO) to characterize this specific symptom further. General questions about onset ('How did it begin?') were partially covered, and severity ('How severe is it?') can be asked after gaining more descriptive details. Other questions are lower priority system reviews at this stage.",
+            "qid": "G7XXO"
+        }
+    },
+    {
+        "nurse_response": {
+            "question": "Thank you for sharing that, Arthur. I know it must be uncomfortable. To help me understand the swelling better, can you describe what it feels like in your belly and legs?"
+        }
+    },
+    {
+        "patient_response": {
+            "answer": "My belly feels really tight, like it's stretched out too much. It's hard, not soft. And my legs, especially around my ankles, they're so puffy and don't feel like my own. Everything just feels... heavy."
+        }
+    },
+    {
+        "dynamic_q_response": {
+            "questions": [
+                "Have you noticed any changes in your urination, like less urine or the color of it?",
+                "Are you experiencing any shortness of breath or difficulty breathing, especially when lying down?",
+                "Have you had any recent changes in your diet, or noticed any nausea or decreased appetite?"
+            ]
+        }
+    },
+    {
+        "mananger_response": {
+            "question": "How severe is it?",
+            "end_conversation": false,
+            "reasoning": "The patient has described the onset, location, and character of the swelling. The next logical step to fully characterize the symptom (swelling) is to ask about its severity. Questions about urination, shortness of breath, and appetite are relevant but follow-ups to the current symptom take precedence. Questions 'How did it begin?' and 'Where is it located?' were filtered out as the patient provided this information in previous turns. Duplicate urination questions (LR053, TJDWE) were noted.",
+            "qid": "00005"
+        }
+    },
+    {
+        "nurse_response": {
+            "question": "I hear how uncomfortable that all sounds, Arthur, with the tightness and heaviness. On a scale of 0 to 10, with 10 being the worst, how severe would you say this discomfort is right now?"
+        }
+    },
+    {
+        "patient_response": {
+            "answer": "It's not really sharp pain, you know? It's more of a dull, heavy ache, especially here on my right side. I'd say... maybe a 3 out of 10?"
+        }
+    },
+    {
+        "dynamic_q_response": {
+            "questions": [
+                "Have you noticed any changes in the color or frequency of your urine?",
+                "Have you experienced any nausea, vomiting, or changes in your appetite recently?",
+                "Have you had any fever or chills?"
+            ]
+        }
+    },
+    {
+        "mananger_response": {
+            "question": "Have you had any fever or chills?",
+            "end_conversation": false,
+            "reasoning": "Patient has already provided details on onset, description, severity, and location of current symptoms (tiredness, swelling, itchiness, dull ache). Questions regarding 'How did it begin?' (00003) and 'Where is it located?' (00004) were excluded as their concepts were covered. The current task is to broaden the review of systems. Among the remaining relevant questions, checking for fever or chills (1N5F8) is a foundational systemic inquiry, making it the most appropriate next step.",
+            "qid": "1N5F8"
+        }
+    },
+    {
+        "nurse_response": {
+            "question": "I understand that the discomfort is more of a dull, heavy ache for you, Arthur. To get a clearer picture of what's going on, have you experienced any fever or chills recently?"
+        }
+    },
+    {
+        "patient_response": {
+            "answer": "No, no fever or chills. Just this... heavy feeling. And I'm so tired all the time."
+        }
+    },
+    {
+        "dynamic_q_response": {
+            "questions": [
+                "Have you noticed any changes in your bowel movements or the color of your urine?",
+                "Are you experiencing any shortness of breath or difficulty breathing?",
+                "Have you had any nausea or vomiting?"
+            ]
+        }
+    },
+    {
+        "mananger_response": {
+            "question": "Have you noticed any changes in your urination, like decreased output or color?",
+            "end_conversation": false,
+            "reasoning": "Patient has described the onset, character, severity, and location of their main discomfort and swelling, and denied fever/chills. Questions regarding onset and location were filtered out as they were already addressed. Given the patient's swelling in the belly and legs, asking about urination changes is a high-priority follow-up related to fluid balance and potential kidney involvement, which is common in hepatology cases. Other questions about appetite/nausea/vomiting and shortness of breath are also relevant but urination is a more direct follow-up to the swelling described.",
+            "qid": "LR053"
+        }
+    },
+    {
+        "nurse_response": {
+            "question": "I understand you've been feeling tired and dealing with swelling and a dull ache. Regarding your body's processes, have you noticed any changes in your urination recently, Arthur? For example, has the amount you're urinating decreased, or has the color changed?"
+        }
+    },
+    {
+        "patient_response": {
+            "answer": "My urination... um, yes, it's been darker. Like a deep orange, almost. And I don't seem to be going as much as I used to, no."
+        }
+    },
+    {
+        "dynamic_q_response": {
+            "questions": [
+                "Have you noticed any changes in your bowel movements, such as constipation or diarrhea?",
+                "Are you experiencing any nausea or vomiting?",
+                "Have you had any recent travel or exposure to anyone who has been ill?"
+            ]
+        }
+    },
+    {
+        "mananger_response": {
+            "question": "Have you noticed any changes in your bowel movements, such as constipation or diarrhea?",
+            "end_conversation": false,
+            "reasoning": "Patient answered about urination changes in the last turn, so questions about urine are excluded. Onset, pain location, pain character, severity, and fever have also been covered. In a hepatology context, after discussing urination, inquiring about bowel movements (stool color/consistency) is a highly relevant and logical next step to complete the systemic assessment. Therefore, question AMYSE is selected.",
+            "qid": "AMYSE"
+        }
+    },
+    {
+        "nurse_response": {
+            "question": "I understand about the changes in your urination, Arthur. Now, regarding your bowel movements, have you noticed any changes recently, like constipation or diarrhea?"
+        }
+    },
+    {
+        "patient_response": {
+            "answer": "Not really. They seem... pretty normal, I think. Maybe a bit lighter in color sometimes? But no real trouble going."
+        }
+    },
+    {
+        "dynamic_q_response": {
+            "questions": [
+                "Have you experienced any nausea or vomiting, or noticed any yellowing of your skin or eyes?",
+                "Regarding your fatigue, how has it been impacting your daily activities?",
+                "Have you had any recent travel or exposure to anyone who has been sick?"
+            ]
+        }
+    },
+    {
+        "mananger_response": {
+            "question": "Have you experienced any nausea or vomiting, or noticed any yellowing of your skin or eyes?",
+            "end_conversation": false,
+            "reasoning": "Patient has denied fever and described changes in urination and bowel movements. The question 'How did it begin?' (00003) is excluded because the patient detailed the onset of symptoms. Questions about urine changes (TJDWE, WS408, 24T8H) are excluded because the patient already described dark urine and lighter stool. The patient mentioned 'dull, heavy ache, especially here on my right side,' providing sufficient location for the ache, so 'Where is it located?' (00004) is less urgent. The selected question (VBXQZ) addresses unasked, high-priority symptoms like nausea, vomiting, and jaundice (yellowing skin/eyes), which are crucial for a patient attending a Hepatology Clinic and have not been covered yet.",
+            "qid": "VBXQZ"
+        }
+    },
+    {
+        "nurse_response": {
+            "question": "I understand that things seem to be fairly normal with your bowel movements, Arthur. To make sure I'm not missing anything, have you experienced any nausea or vomiting recently, or have you noticed any yellowing of your skin or eyes?"
+        }
+    },
+    {
+        "patient_response": {
+            "answer": "I haven't felt sick to my stomach like that, no vomiting. But... my eyes, I think they look a little yellow. My wife mentioned it too. And my skin, it feels so itchy, all the time."
+        }
+    },
+    {
+        "dynamic_q_response": {
+            "questions": [
+                "Have you noticed any changes in the color of your stool, Arthur?",
+                "Have you experienced any unintentional weight loss recently?",
+                "Do you have any pain or difficulty when you urinate?"
+            ]
+        }
+    },
+    {
+        "mananger_response": {
+            "question": "Regarding your fatigue, how has it been impacting your daily activities?",
+            "end_conversation": false,
+            "reasoning": "Patient consistently mentioned being 'so tired all the time.' Questions regarding onset, location, pain description, fever, urine changes, bowel movements, and nausea/vomiting were excluded based on previous conversation turns. While the patient just mentioned yellowing eyes and itchy skin, there are no specific drill-down questions for these new symptoms in the list. Therefore, selecting a question to characterize the impact of fatigue, a prominent and repeated symptom, is a logical next step to understand its functional impact.",
+            "qid": "VYGKQ"
+        }
+    },
+    {
+        "nurse_response": {
+            "question": "I understand about the itchiness and the yellowing you've noticed. You also mentioned feeling tired earlier. To help me understand how this fatigue is affecting you, can you tell me how it's been impacting your daily activities?"
+        }
+    },
+    {
+        "patient_response": {
+            "answer": "I can barely get out of bed most mornings. Driving my truck... I can't do that right now. Even just walking to the kitchen feels like a marathon. Sarah has to help me with a lot of things."
+        }
+    },
+    {
+        "dynamic_q_response": {
+            "questions": [
+                "Have you experienced any abdominal pain, or has the dull ache on your right side worsened?",
+                "Have you had any recent cuts or injuries, especially on your legs?",
+                "Do you have any history of liver problems or hepatitis?"
+            ]
+        }
+    },
+    {
+        "mananger_response": {
+            "question": "Do you have any history of liver problems or hepatitis?",
+            "end_conversation": false,
+            "reasoning": "Several questions were excluded: 'How did it begin?' (00003) and 'Where is it located?' (00004) were covered by the patient's initial descriptions. Questions about urination changes (TJDWE, WS408) were covered when the patient described dark, decreased urine. Questions about nausea/vomiting (6BEZA, 4PZGA, parts of 8ZLBL, CXKM4) were covered when the patient denied them. Changes in bowel movements (part of 24T8H, PFOAH) were covered by the patient's response. Weight loss (4RFNS) was excluded as the patient described feeling 'heavy' and 'tight belly,' indicating weight/size change as complete per semantic exclusion. Abdominal pain (ADRQ8) was covered by the description of a dull ache on the right side. Given the patient is a new patient at a Hepatology Clinic and has multiple symptoms suggestive of liver issues (jaundice, swelling, dark urine, light stool, fatigue, itchiness), prioritizing a High-Risk Verification question regarding a history of liver problems or hepatitis (CLGPD) is crucial for clinical context, as per the decision algorithm.",
+            "qid": "CLGPD"
+        }
+    },
+    {
+        "nurse_response": {
+            "question": "Arthur, to get a complete picture of your health, do you have any history of liver problems or hepatitis?"
+        }
+    },
+    {
+        "patient_response": {
+            "answer": "Well, about ten years ago, my regular doctor mentioned something about a fatty liver. Said I should watch my diet. But I didn't think much of it then. No, no hepatitis that I know of."
+        }
+    },
+    {
+        "dynamic_q_response": {
+            "questions": [
+                "Have you noticed any changes in the color of your stools, such as them becoming pale or clay-colored?",
+                "Are you experiencing any pain or discomfort in your upper right abdomen, where your liver is located?",
+                "Have you had any recent unexplained weight loss or changes in your appetite?"
+            ]
+        }
+    },
+    {
+        "mananger_response": {
+            "question": "Are you experiencing any pain or discomfort in your upper right abdomen, where your liver is located?",
+            "end_conversation": false,
+            "reasoning": "Patient mentioned a 'dull, heavy ache' on their right side in Turn 6. Given the patient's history of fatty liver and current symptoms (jaundice, swelling, dark urine), it's critical to clarify the exact location of this discomfort in relation to the liver. Questions about onset, weight, fever, urine changes, stool changes, and nausea/vomiting were excluded based on previous patient responses. This question provides a specific follow-up to a key symptom related to the patient's primary complaint and clinic visit reason.",
+            "qid": "2GGFS"
+        }
+    },
+    {
+        "nurse_response": {
+            "question": "You mentioned feeling a dull, heavy ache on your right side earlier, Arthur. Can you tell me if that's specifically in your upper right abdomen, where the liver is located?"
+        }
+    },
+    {
+        "patient_response": {
+            "answer": "Yes, that's exactly where it is. Right... right up here. Feels kinda heavy, like a dull ache."
+        }
+    },
+    {
+        "dynamic_q_response": {
+            "questions": [
+                "Have you noticed any changes in your stool color, such as pale or clay-colored stools?",
+                "Have you experienced any unintentional weight loss or changes in your appetite?",
+                "Are you experiencing any shortness of breath or difficulty breathing when lying down?"
+            ]
+        }
+    },
+    {
+        "mananger_response": {
+            "question": "Have you experienced any shortness of breath or changes in your appetite?",
+            "end_conversation": false,
+            "reasoning": "Patient has provided details on onset, severity, character, and location of the ache. They have also provided information on swelling, fatigue, itchiness, urine changes, and denied fever/chills and nausea/vomiting. The last turn confirmed the specific location of the dull ache, completing its initial characterization. Questions related to weight loss were excluded because the patient described significant swelling ('belly feels really tight', 'legs puffy'), which covers the concept of weight/size change. Questions regarding onset, location of pain, fever, urine changes, stool changes, nausea, and vomiting were also excluded as they have already been addressed. The selected question (HOIZL) addresses two new, highly relevant symptoms (shortness of breath and appetite changes) for a patient with a history of fatty liver and current symptoms of fluid retention and fatigue, which are crucial for a comprehensive assessment of liver health and systemic well-being. This follows the prioritization of moving to other important symptoms once the chief complaint is sufficiently characterized.",
+            "qid": "HOIZL"
+        }
+    },
+    {
+        "nurse_response": {
+            "question": "I understand you're experiencing some fatigue and discomfort. To get a full picture, have you noticed any shortness of breath lately, or any changes in your appetite?"
+        }
+    },
+    {
+        "patient_response": {
+            "answer": "Yeah, breathing is a bit tough, especially when I try to lie down. My stomach feels so tight. And my appetite... it's not great. Food just doesn't taste like much anymore."
+        }
+    },
+    {
+        "dynamic_q_response": {
+            "questions": [
+                "Have you noticed any swelling or discomfort in your abdomen beyond the general tightness?",
+                "Has your stool color changed, for instance, becoming pale or clay-colored?",
+                "Have you experienced any confusion or difficulty concentrating, beyond the tiredness?"
+            ]
+        }
+    },
+    {
+        "mananger_response": {
+            "question": "Have you experienced any confusion or difficulty concentrating, beyond the tiredness?",
+            "end_conversation": false,
+            "reasoning": "Patient has reported numerous symptoms consistent with liver dysfunction (fatigue, swelling, itchiness, yellowing eyes, dark urine, pale stool, right upper quadrant discomfort, shortness of breath). Many general and specific symptom questions were excluded due to prior discussion (onset, character, severity, fever, urine changes, stool color, nausea/vomiting, appetite, shortness of breath, location of pain, impact of fatigue, history of liver issues, weight change). The remaining questions were reviewed for priority. While travel history and injuries are general screening, 'confusion or difficulty concentrating' (hepatic encephalopathy) is a critical potential complication of severe liver disease and directly relates to the chief complaint and patient's general fatigue, making it the highest priority follow-up at this stage. Therefore, question 8X2LP was selected.",
+            "qid": "8X2LP"
+        }
+    },
+    {
+        "nurse_response": {
+            "question": "I understand that the fatigue is making everyday activities a challenge, Arthur. You also mentioned that the tightness in your belly makes breathing difficult. Beyond that tiredness, have you experienced any confusion or difficulty concentrating lately?"
+        }
+    },
+    {
+        "patient_response": {
+            "answer": "Yeah... sometimes. I find myself forgetting things, like where I put my keys, or I\u2019ll lose my train of thought mid-sentence. It\u2019s embarrassing, really. And my skin has been so itchy too, all over. No rash, just... itchy."
+        }
+    },
+    {
+        "dynamic_q_response": {
+            "questions": [
+                "Have you had any unintentional weight loss?",
+                "Have you noticed any bleeding from your gums or nose, or blood in your stool?",
+                "Are you experiencing any abdominal pain that is sharp or worsens with deep breaths?"
+            ]
+        }
+    },
+    {
+        "mananger_response": {
+            "question": "Have you noticed any changes in the color of your stools, such as them becoming pale or clay-colored?",
+            "end_conversation": false,
+            "reasoning": "Patient previously mentioned their stool color was 'a bit lighter in color sometimes'. To follow the Semantic Exclusion Protocol and clarify a critical red flag symptom, I am asking a specific follow-up question regarding 'pale or clay-colored' stools, as this was not explicitly addressed. I excluded questions about onset, location, severity, fever, urination changes, nausea, vomiting, appetite, general weight changes (due to description of belly tightness/heaviness), SOB, confusion, and general pain characteristics as these topics were already sufficiently covered or implied as complete.",
+            "qid": "MY205"
+        }
+    },
+    {
+        "nurse_response": {
+            "question": "Arthur, you mentioned things seemed pretty normal with your bowel movements, but to be absolutely sure, have you noticed any changes in their color recently, like them becoming pale or clay-colored?"
+        }
+    },
+    {
+        "patient_response": {
+            "answer": "No, not really. They seem pretty normal, I think. Just... regular."
+        }
+    },
+    {
+        "dynamic_q_response": {
+            "questions": [
+                "Have you noticed any dark or tarry stools, or any blood in your stool?",
+                "Have you had any recent abdominal surgeries or injuries?",
+                "Are you experiencing any pain when you try to urinate, or any pain in your lower back?"
+            ]
+        }
+    },
+    {
+        "mananger_response": {
+            "question": "Have you noticed any bleeding from your gums or nose, or blood in your stool?",
+            "end_conversation": false,
+            "reasoning": "The patient has described swelling, fatigue, jaundice, and other symptoms consistent with liver issues. I filtered out questions related to onset, location, severity, fever, urination, bowel movements, nausea, appetite, fatigue impact, confusion, and specific stool/urine colors, as these topics have been explicitly discussed and are complete. The remaining questions include general screening and red flag symptoms. Prioritizing high-risk verification, I selected the question about bleeding from gums/nose or blood in stool, as these are critical signs to assess in the context of potential liver disease complications, which remain unaddressed.",
+            "qid": "W54MV"
+        }
+    },
+    {
+        "nurse_response": {
+            "question": "I understand that your bowel movements seem normal, Arthur. However, to be thorough, have you noticed any bleeding from your gums or nose recently, or any blood in your stool?"
+        }
+    },
+    {
+        "patient_response": {
+            "answer": "No, nothing like that. My gums and nose seem fine. And my... uh... my stool looks normal. But I have noticed I bruise really easily. Like, I'll bump into the counter and get a big purple mark."
+        }
+    },
+    {
+        "dynamic_q_response": {
+            "questions": [
+                "Have you experienced any unintentional weight loss?",
+                "Are you experiencing any pain or discomfort when you urinate?",
+                "Have you had any recent travel or exposure to anyone who has been ill?"
+            ]
+        }
+    },
+    {
+        "mananger_response": {
+            "question": "Have you had any recent cuts or injuries, especially on your legs?",
+            "end_conversation": false,
+            "reasoning": "Patient previously reported easy bruising. This question logically follows to explore skin integrity and potential related injuries, especially in the context of swelling in the legs and potential bleeding disorders associated with liver issues. Questions about weight loss were excluded because the patient mentioned 'pants don't fit' and 'belly is huge', indicating weight changes/fluid retention, making the topic of weight covered by the semantic exclusion protocol. Questions about urination and bowel movements (color/frequency), shortness of breath, nausea/vomiting, appetite, pain location/severity, fever/chills, and travel history were also excluded as these topics were already addressed in the conversation.",
+            "qid": "0F808"
+        }
+    },
+    {
+        "nurse_response": {
+            "question": "Arthur, you mentioned that your legs feel puffy and don't feel like your own, and that you're bruising easily. Have you had any recent cuts or injuries, especially on your legs, that might be related to that?"
+        }
+    },
+    {
+        "patient_response": {
+            "answer": "No, not really. I mean, I bumped my arm on the truck door yesterday, and now there's this huge purple bruise. But no cuts or anything like that. It's just... I look at my legs and they're so swollen, and then I notice these marks."
+        }
+    },
+    {
+        "dynamic_q_response": {
+            "questions": [
+                "Has your urine output changed recently in terms of frequency or volume?",
+                "Have you experienced any abdominal pain that is sharp or stabbing in nature?",
+                "Have you noticed any changes in your stool consistency or any signs of bleeding?"
+            ]
+        }
+    },
+    {
+        "mananger_response": {
+            "question": "Are you experiencing any abdominal pain that is sharp or worsens with deep breaths?",
+            "end_conversation": false,
+            "reasoning": "The patient previously described a 'dull, heavy ache' on his right side (QID 00004 was excluded). This question probes for new, potentially acute characteristics of abdominal pain (sharpness, pleuritic nature) which are crucial to rule out complications. All other similar questions regarding onset, location, severity, fever, chills, urination changes, stool changes, nausea/vomiting, appetite, jaundice, fatigue impact, and general bleeding have been covered or explicitly denied. Questions about travel, weight loss, and pain with urination are lower priority compared to further characterizing abdominal pain in a patient with suspected liver pathology.",
+            "qid": "ZF6QL"
+        }
+    },
+    {
+        "nurse_response": {
+            "question": "I understand you're feeling a lot of discomfort, Arthur. You mentioned your belly feels tight, and sometimes breathing is difficult. Does that tightness or any discomfort in your abdomen feel like a sharp pain, or does it get worse when you take a deep breath?"
+        }
+    },
+    {
+        "patient_response": {
+            "answer": "No, not really sharp. It's more like a... a dull, heavy ache. Right here, under my ribs on this side. (Points to upper right abdomen). It's just always there, you know? And yeah, when my stomach gets really big like this, it feels tight and makes it harder to take a full breath."
+        }
+    },
+    {
+        "dynamic_q_response": {
+            "questions": [
+                "You mentioned your eyes look a little yellow and your skin is itchy; have you noticed any changes in the color of your stools recently, like them becoming pale or clay-colored?",
+                "Given the swelling in your legs and the easy bruising, have you experienced any bleeding from your gums or nose?",
+                "You mentioned a dull, heavy ache in your upper right abdomen and difficulty breathing due to abdominal tightness; have you had any recent significant weight loss or changes in appetite?"
+            ]
+        }
+    },
+    {
+        "mananger_response": {
+            "question": "Have you experienced any abdominal pain, or has the dull ache on your right side worsened?",
+            "end_conversation": false,
+            "reasoning": "The patient has described the onset, character, severity, and location of the dull ache in the upper right abdomen. To fully characterize this primary symptom, it is essential to understand its progression, specifically if it has worsened. Several questions about weight loss, appetite changes, nausea/vomiting, fever, urine changes, stool changes (pale/clay, blood/tarry), short of breath, and bleeding (gums/nose) were excluded as they were already addressed in the conversation history, or the patient provided a definitive answer.",
+            "qid": "ADRQ8"
+        }
+    },
+    {
+        "nurse_response": {
+            "question": "I understand that the tightness and dull ache in your side are always there, Arthur. Has that discomfort, particularly the dull ache on your right side, gotten any worse recently?"
+        }
+    },
+    {
+        "patient_response": {
+            "answer": "It's not really gotten worse, no. It's just... there. A dull, heavy feeling. Maybe a 3 out of 10, like I told my wife. It's the other things that are really bothering me."
+        }
+    },
+    {
+        "dynamic_q_response": {
+            "questions": [
+                "Have you noticed any changes in your thinking, like confusion or trouble concentrating?",
+                "Has anyone else mentioned that your skin or the whites of your eyes appear yellow?",
+                "Could you describe the color of your urine recently?"
+            ]
+        }
+    },
+    {
+        "mananger_response": {
+            "question": "Have you had any recent travel or exposure to anyone who has been ill?",
+            "end_conversation": false,
+            "reasoning": "Many questions were excluded due to the patient already discussing or denying the concepts: onset of symptoms, swelling character/location/severity, pain character/severity/location, fever/chills, urine changes, bowel movement changes, nausea/vomiting, jaundice, itchiness, impact of fatigue, liver history, shortness of breath, appetite changes, cognitive changes, bleeding, easy bruising, recent injuries related to bruising, and pain progression. The remaining questions include travel/exposure, pain with urination, lower back pain, and abdominal surgeries. I selected 'Have you had any recent travel or exposure to anyone who has been ill?' (qid: H2EP2) as it's a pertinent screening question for potential infectious causes of liver disease, which aligns with the patient's current symptoms and clinic visit.",
+            "qid": "H2EP2"
+        }
+    },
+    {
+        "nurse_response": {
+            "question": "Arthur, to make sure we're covering all bases, have you traveled anywhere recently or been around anyone who has been sick?"
+        }
+    },
+    {
+        "patient_response": {
+            "answer": "No, not really. I mostly just drive my truck, and I've been on medical leave for a few weeks now. Haven't been anywhere interesting or seen many people, really."
+        }
+    },
+    {
+        "dynamic_q_response": {
+            "questions": [
+                "Have you noticed any changes in the consistency or frequency of your bowel movements, such as pale or clay-colored stools?",
+                "Have you experienced any abdominal pain that is sharp or worsens with deep breaths?",
+                "Are you experiencing any confusion or difficulty concentrating?"
+            ]
+        }
+    },
+    {
+        "mananger_response": {
+            "question": "Do you have any pain or difficulty when you urinate?",
+            "end_conversation": false,
+            "reasoning": "The patient has provided extensive details on onset, swelling, pain character/severity/location, fever (denied), urine changes (color, volume), stool changes (denied pale/clay), nausea/vomiting (denied), jaundice, itchiness, fatigue impact, liver history, shortness of breath, decreased appetite, confusion, easy bruising, and travel history (denied). According to the Exclusion Protocol, questions about weight were excluded as the patient described 'belly is huge' and 'feel heavy' which covers the concept of weight change. Questions about stool color (pale/clay) were explicitly denied after direct questioning. The remaining relevant and unasked topics include pain/difficulty with urination and abdominal surgeries/injuries. Given that the patient already reported changes in urine color and volume, asking about pain or difficulty with urination is the most logical and immediate follow-up to further characterize the urinary system.",
+            "qid": "GEAAS"
+        }
+    },
+    {
+        "nurse_response": {
+            "question": "I understand you've noticed your urine is darker and you're not urinating as much. Arthur, do you also experience any pain or difficulty when you urinate?"
+        }
+    },
+    {
+        "patient_response": {
+            "answer": "No, no pain there. It's just... everything else feels wrong. My skin itches all the time, and I'm so tired. And this belly... it's like I've swallowed a beach ball."
+        }
+    },
+    {
+        "dynamic_q_response": {
+            "questions": [
+                "Have you experienced any unintentional weight loss recently?",
+                "Have you noticed any changes in your stools, such as pale or clay-colored, or any blood in them?",
+                "Do you have any history of gallstones or gallbladder problems?"
+            ]
+        }
+    },
+    {
+        "mananger_response": {
+            "question": "Do you have any history of gallstones or gallbladder problems?",
+            "end_conversation": false,
+            "reasoning": "Patient has provided detailed information on onset, character, severity, location of pain, urination changes, fatigue, appetite, confusion, and bruising. I have excluded questions related to these topics based on the Exclusion Protocol (e.g., all weight/appetite questions due to 'belly is huge' and explicit mention of decreased appetite; all urine color/frequency questions; all stool color questions based on the 'Vague Answer' rule as patient reported 'normal' after being probed; all sharp pain questions as patient described dull ache; all fever/chills questions). The patient also denied bleeding from gums/nose, blood in stool, recent travel, and pain with urination. The remaining valid questions are about abdominal surgeries/injuries and gallstones/gallbladder problems. Given the patient's symptoms (jaundice, right upper quadrant pain) and visit to a Hepatology Clinic, a history of gallstones or gallbladder problems is a high-priority inquiry for differential diagnosis.",
+            "qid": "9NOHW"
+        }
+    },
+    {
+        "nurse_response": {
+            "question": "Arthur, you've mentioned a lot of discomfort, including the swelling and the dull ache on your right side. To help me understand everything fully, do you have any history of gallstones or gallbladder problems?"
+        }
+    },
+    {
+        "patient_response": {
+            "answer": "Gallstones? No, nobody ever mentioned anything like that. Just... the fatty liver thing, a while back. They never really said much about it."
+        }
+    },
+    {
+        "dynamic_q_response": {
+            "questions": [
+                "You mentioned your eyes look a little yellow. Have you noticed any changes in the color of your stools, like them becoming pale or clay-colored?",
+                "Given the swelling in your legs and abdomen, and the bruising, have you experienced any bleeding from your gums or nose recently?",
+                "You mentioned your appetite isn't great and food doesn't taste like much. Have you experienced any unintentional weight loss recently?"
+            ]
+        }
+    }
+]

@@ -1,0 +1,27 @@
+[
+    {
+        "role" : "nurse",
+        "content" : "What brings you in today?",
+        "qid" : "00001"
+    },
+    {
+        "role" : "nurse",
+        "content" : "When did it start?",
+        "qid" : "00002"
+    },
+    {
+        "role" : "nurse",
+        "content" : "How did it begin?",
+        "qid" : "00003"
+    },
+    {
+        "role" : "nurse",
+        "content" : "Where is it located?",
+        "qid" : "00004"
+    },
+    {
+        "role" : "nurse",
+        "content" : "How severe is it?",
+        "qid" : "00005"
+    }
+]
